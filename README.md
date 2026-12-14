@@ -1,16 +1,18 @@
-## Hi there 👋
+# Marco Di Matteo
 
-<!--
-**Marcod01/Marcod01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data analyst and M.S. Data Science & AI student at Florida International University (Spring 2027), based in Miami.
 
-Here are some ideas to get you started:
+## Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it shows | Tools |
+|---|---|---|
+| [Life expectancy across U.S. counties](https://github.com/Marcod01/life-expectancy-county-analysis) | Regression on 2,752 counties; income and smoking were the top drivers (test R² = 0.67) | R |
+| [Credit risk: why approved loans default](https://github.com/Marcod01/credit-risk-analysis) | Default prediction on 2.26M Lending Club loans, built without leaky features | Python, scikit-learn |
+
+## Skills
+
+Python (pandas, scikit-learn, statsmodels) · SQL (MySQL) · R · Excel · Regression · Hypothesis testing · Machine learning · Data cleaning
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/marco-di-matteo07) · Marcodimatteo07@gmail.com · English & Spanish
